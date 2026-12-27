@@ -1,0 +1,63 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #e8edf5;
+  background: #0b1018;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+
+  --bg: #0b1018;
+  --sidebar: #0d131d;
+  --panel: #111a26;
+  --panel-hover: #172331;
+  --border: #202c3a;
+  --text: #e8edf5;
+  --muted: #8996a8;
+  --subtle: #59687b;
+  --teal: #38d6bd;
+  --teal-dim: rgba(56, 214, 189, 0.12);
+  --blue: #5b9cff;
+  --purple: #a78bfa;
+  --orange: #f5a65b;
+  --green: #55d69e;
+  --mono: 'DM Mono', monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+button, input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible, input:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: rgba(56, 214, 189, 0.25);
+  color: white;
+}
+
+#root {
+  min-height: 100vh;
+}
